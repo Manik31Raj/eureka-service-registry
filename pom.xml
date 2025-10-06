@@ -30,7 +30,7 @@
 			<properties>
 				<spring.profiles.active>local</spring.profiles.active>
 				<logging.path>
-					D:\\ctws\\aug25ct\\logs\\eureka-service-registry</logging.path>
+                    C:\\Users\MANIK RAJ\\Desktop\\Stripe\\logs\\eureka-service-registry</logging.path>
 			</properties>
 		</profile>
 		<profile>
